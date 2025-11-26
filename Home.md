@@ -10,13 +10,13 @@ https://detail.tmall.com/item.htm?_u=q9omv2u5e58&id=620545735744&pisk=gu9gTENZmC
 將 shell_command.yaml 放入 /homeassistant/packages/poe108d_sw.yaml
 
 自動化
-重起 switch 
-action: shell_command.poe108d_switch_reboot
-data: 
-  ip: 192.168.60.15
+`重起 switch `
+`action: shell_command.poe108d_switch_reboot`
+`data: `
+  `ip: 192.168.60.15`
 重起port 
-action: shell_command.poe108d_port_reboot
-data: 
-  ip: 192.168.60.15
-  opcode: 101
+`action: shell_command.poe108d_port_reboot`
+`data: `
+  `ip: 192.168.60.15`
+  `opcode: 101`
 opcode 為 port 的id
